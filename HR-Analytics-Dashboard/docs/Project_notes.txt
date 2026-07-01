@@ -1,0 +1,71 @@
+# Project Notes
+
+## Project Goal
+
+Analyze employee attrition using the IBM HR Analytics dataset and present business insights through an interactive Power BI dashboard.
+
+---
+
+## Business Questions
+
+1. Which department has the highest employee attrition?
+2. Which job roles experience the highest attrition?
+3. Does overtime affect employee attrition?
+4. Which department has the highest average monthly income?
+5. What is the age distribution of employees?
+6. Does attrition differ by gender?
+7. Does marital status relate to employee attrition?
+
+---
+
+## Data Cleaning
+
+Performed in Microsoft Excel.
+
+Steps completed:
+
+- Verified missing values
+- Checked duplicate records
+- Verified data types
+- Removed unnecessary columns:
+  - EmployeeCount
+  - EmployeeNumber
+  - Over18
+  - StandardHours
+
+---
+
+## SQL Skills Demonstrated
+
+- SELECT
+- WHERE
+- GROUP BY
+- ORDER BY
+- COUNT
+- AVG
+- DISTINCT
+- HAVING
+
+---
+
+## Power BI Skills Demonstrated
+
+- Data Import
+- Power Query
+- DAX Measures
+- Calculated Columns
+- KPI Cards
+- Clustered Bar Charts
+- Clustered Column Charts
+- Donut Charts
+- Slicers
+- Dashboard Design
+
+---
+
+## Key Insights
+
+- Research & Development had the highest number of employee exits.
+- Laboratory Technicians recorded the highest attrition among job roles.
+- Employees working overtime showed higher attrition than those who did not.
+- Sales had the highest average monthly income.
