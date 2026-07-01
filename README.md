@@ -130,7 +130,7 @@ HR-Analytics-Dashboard/
 
 ## Author
 
-Merle
+Sinned Andrew D. Merle
 
 BS Computer Engineering Graduate
 
